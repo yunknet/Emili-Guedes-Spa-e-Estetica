@@ -441,11 +441,9 @@ input.is-invalid { border-color: #b4472f; }
   .wa-float::before { animation: none; display: none; }
   .card:hover, .world:hover img, .card:hover .card__media img, .btn:hover { transform: none; }
 
-  /* faixa de serviços: texto parado, quebrando linha, em vez de deslizar */
-  .marquee { padding: 16px 0; }
-  .marquee__track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 6px 14px; padding: 0 16px; white-space: normal; font-size: 1.15rem; }
-  .marquee__track > :nth-child(n+19) { display: none; }
-  .marquee__track > i:nth-child(18) { display: none; }
+  /* faixa de serviços continua passando, contida na própria largura */
+  .marquee { padding: 16px 0; overflow: hidden; contain: paint; }
+  .marquee__track { font-size: 1.2rem; animation-duration: 32s; }
 }
 
 /* Foto de perfil em P&B no fundo do topo, terminando no botão "Agendar pelo WhatsApp" */
