@@ -434,3 +434,19 @@ wireWhatsApp();
 renderChips();
 renderCards();
 renderCart();
+
+/* Altura da foto de fundo do topo: vai até o fim do botão "Agendar pelo WhatsApp" */
+(function () {
+  const hero = document.querySelector('.hero');
+  const pic = document.querySelector('.hero__portrait');
+  const btn = document.querySelector('.hero__cta .btn--primary');
+  if (!hero || !pic || !btn) return;
+  const fit = () => {
+    const h = btn.getBoundingClientRect().bottom - hero.getBoundingClientRect().top;
+    pic.style.setProperty('--portrait-h', Math.round(h) + 'px');
+  };
+  fit();
+  addEventListener('resize', fit);
+  addEventListener('load', fit);
+  if (document.fonts) document.fonts.ready.then(fit);
+})();

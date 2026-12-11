@@ -447,3 +447,27 @@ input.is-invalid { border-color: #b4472f; }
   .marquee__track > :nth-child(n+19) { display: none; }
   .marquee__track > i:nth-child(18) { display: none; }
 }
+
+/* Foto de perfil em P&B no fundo do topo, terminando no botão "Agendar pelo WhatsApp" */
+.hero__portrait {
+  position: absolute; top: 0; left: 0; width: 44%; height: var(--portrait-h, 620px); z-index: 0; pointer-events: none;
+  background: url("assets/img/perfil_pb.webp") no-repeat;
+  background-size: auto 100%;
+  background-position: right 0 top 0;
+  transform: translateX(-24%);        /* parte do rosto fica para fora da tela */
+  opacity: .32;
+  -webkit-mask-image: linear-gradient(90deg, #000 45%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 20%, #000 80%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, #000 45%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 20%, #000 80%, transparent 100%);
+  mask-composite: intersect;
+}
+.hero__grid { position: relative; z-index: 1; }
+@media (max-width: 920px) {
+  .hero__portrait { left: -140px; width: var(--portrait-h, 520px); background-position: left 0 top 0; transform: none; opacity: .24; }
+}
+/* Legibilidade do texto sobre a foto */
+.hero__copy .eyebrow, .hero__title, .hero__lead { text-shadow: 0 0 18px var(--cream), 0 0 6px var(--cream), 0 0 2px var(--cream); }
+.hero__lead { color: #4a5651; }
+@media (max-width: 600px) {
+  .hero__portrait { left: -70px; width: 320px; background-size: 320px auto; background-position: left 0 top 70px; }
+}
