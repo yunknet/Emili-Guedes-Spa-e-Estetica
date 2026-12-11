@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emili Guedes Spa &amp; Estética | 1º Head Spa de Montes Claros</title>
+  <meta name="description" content="Emili Guedes Spa & Estética — o primeiro Head Spa de Montes Claros. Spa, massagens, limpeza de pele, peelings, depilação a laser, HIFU e MACI. Agende pelo WhatsApp." />
+  <meta name="theme-color" content="#0f4a37" />
+  <meta property="og:title" content="Emili Guedes Spa & Estética" />
+  <meta property="og:description" content="1º Head Spa de Montes Claros. Uma pausa para cuidar de você: da cabeça aos pés." />
+  <meta property="og:image" content="assets/img/hero.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/monograma.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DaySpa",
+    "name": "Emili Guedes Spa & Estética",
+    "image": "assets/img/hero.webp",
+    "telephone": "+55 38 99225-0751",
+    "address": {"@type": "PostalAddress","streetAddress": "R. Tupinambás, 13 - Edifício Absoluto","addressLocality": "Montes Claros","addressRegion": "MG","postalCode": "39401-509","addressCountry": "BR"},
+    "geo": {"@type": "GeoCoordinates","latitude": -16.7243226,"longitude": -43.8726893},
+    "aggregateRating": {"@type": "AggregateRating","ratingValue": "5.0","reviewCount": "121"},
+    "sameAs": ["https://www.instagram.com/emiliguedespaestetica"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Emili Guedes Spa & Estética — início">
+        <img src="assets/img/monograma.webp" alt="" width="38" height="40" />
+        <span class="brand__text">Emili Guedes<small>Spa &amp; Estética</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#headspa">Head Spa</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#indique">Indique &amp; Ganhe</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header__actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Abrir minha seleção">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <a class="btn btn--primary btn--sm hide-mobile" data-wa="Olá! Vim pelo site e gostaria de agendar um horário." href="#">Agendar</a>
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal"><span class="dot"></span> 1º Head Spa de Montes Claros e região</p>
+          <h1 class="hero__title reveal">Uma pausa para cuidar de você — <em>da cabeça aos pés.</em></h1>
+          <p class="hero__lead reveal">Spa sensorial inspirado nas técnicas japonesas e estética avançada com avaliação personalizada. Dois espaços, uma mesma essência: o seu bem-estar.</p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" data-wa="Olá! Vim pelo site e quero agendar minha experiência no Head Spa 🍃" href="#">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><use href="#i-wa"/></svg> Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#catalogo">Ver catálogo e preços</a>
+          </div>
+          <a class="rating reveal" href="https://maps.app.goo.gl/jQwELBGYkewMr4Hi7" target="_blank" rel="noopener">
+            <span class="rating__stars" aria-hidden="true">★★★★★</span>
+            <span><strong>5,0</strong> no Google · 121 avaliações</span>
+          </a>
+        </div>
+        <div class="hero__media reveal">
+          <div class="hero__arch">
+            <img src="assets/img/hero.webp" alt="Cliente relaxando no spa com flor no cabelo" width="1067" height="1600" fetchpriority="high" />
+          </div>
+          <div class="hero__float hero__float--a">
+            <img src="assets/img/sala1.webp" alt="Sala de Head Spa" loading="lazy" />
+          </div>
+          <div class="hero__badge">
+            <img src="assets/img/icone.webp" alt="" />
+            <span>Spa · Sala 212<br />Estética · Sala 1402</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Head Spa</span><i>✦</i><span>Massagem com pedras quentes</span><i>✦</i><span>Limpeza de pele</span><i>✦</i><span>HIFU</span><i>✦</i><span>MACI</span><i>✦</i><span>Depilação a laser</span><i>✦</i><span>Peeling do Mar Morto</span><i>✦</i><span>Drenagem linfática</span><i>✦</i><span>Método Koreano</span><i>✦</i>
+        <span>Head Spa</span><i>✦</i><span>Massagem com pedras quentes</span><i>✦</i><span>Limpeza de pele</span><i>✦</i><span>HIFU</span><i>✦</i><span>MACI</span><i>✦</i><span>Depilação a laser</span><i>✦</i><span>Peeling do Mar Morto</span><i>✦</i><span>Drenagem linfática</span><i>✦</i><span>Método Koreano</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ DOIS UNIVERSOS ============ -->
+    <section class="section worlds">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Dois espaços, uma essência</p>
+          <h2 class="title">Escolha por onde começar</h2>
+        </div>
+        <div class="worlds__grid">
+          <a href="#catalogo" class="world reveal" data-open-tab="spa">
+            <img src="assets/img/grupo.webp" alt="Clientes no escalda-pés do spa" loading="lazy" />
+            <div class="world__body">
+              <span class="world__tag">Sala 212</span>
+              <h3>Spa</h3>
+              <p>Head Spa, combos sensoriais, massagens, spa dos pés, experiências a dois e kids.</p>
+              <span class="world__link">Ver catálogo do Spa →</span>
+            </div>
+          </a>
+          <a href="#catalogo" class="world reveal" data-open-tab="estetica">
+            <img src="assets/img/limpeza.webp" alt="Limpeza de pele" loading="lazy" />
+            <div class="world__body">
+              <span class="world__tag">Sala 1402</span>
+              <h3>Estética</h3>
+              <p>Limpezas de pele, peelings, tratamentos faciais e corporais, laser, HIFU e MACI.</p>
+              <span class="world__link">Ver catálogo da Estética →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HEAD SPA ============ -->
+    <section class="section headspa" id="headspa">
+      <div class="container headspa__grid">
+        <div class="headspa__media reveal">
+          <img class="headspa__img1" src="assets/img/sala3.webp" alt="Cabine de Head Spa" loading="lazy" />
+          <img class="headspa__img2" src="assets/img/capilar.webp" alt="Terapia capilar no Head Spa" loading="lazy" />
+        </div>
+        <div class="headspa__copy">
+          <p class="eyebrow reveal">A experiência</p>
+          <h2 class="title reveal">Head Spa: muito além do cuidado de salão</h2>
+          <p class="reveal">Uma experiência única que une <strong>saúde capilar, relaxamento profundo e bem-estar</strong> em um só lugar. Inspirado nas tradicionais técnicas japonesas, nosso espaço foi criado para quem deseja mais do que um tratamento capilar: um momento de cuidado completo para mente e corpo.</p>
+          <ol class="steps">
+            <li class="reveal"><span>01</span><div><h4>Chegue e desacelere</h4><p>Um ambiente acolhedor, pensado para você se desligar da rotina.</p></div></li>
+            <li class="reveal"><span>02</span><div><h4>Escolha seu combo</h4><p>O ritual que mais combina com o seu momento — de 1h a 2h40.</p></div></li>
+            <li class="reveal"><span>03</span><div><h4>Personalize os sentidos</h4><p>Cardápio sensorial com aromas, texturas e tratamentos para o seu bem-estar.</p></div></li>
+            <li class="reveal"><span>04</span><div><h4>Renove-se</h4><p>Revitalização facial, massagem no couro cabeludo, limpeza profunda e ativos naturais que fortalecem os fios desde a raiz.</p></div></li>
+          </ol>
+          <a class="btn btn--primary reveal" href="#catalogo" data-open-tab="spa">Conhecer os combos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROMOS ============ -->
+    <section class="section promos">
+      <div class="container promos__grid">
+        <article class="promo reveal">
+          <p class="promo__day">Todas as quartas</p>
+          <h3>Limpeza de pele com preço especial</h3>
+          <ul>
+            <li>Convencional <s>R$ 130</s> <strong>R$ 110</strong></li>
+            <li>Limpeza 4D <s>R$ 170</s> <strong>R$ 140</strong></li>
+            <li>+ Dermaplaning por apenas <strong>R$ 30</strong></li>
+          </ul>
+          <small>Com a equipe Carol e Maria Eduarda. Valor para pagamento à vista em dinheiro.</small>
+          <a class="btn btn--light btn--sm" data-wa="Olá! Quero agendar a limpeza de pele promocional de quarta-feira." href="#">Garantir minha quarta</a>
+        </article>
+        <article class="promo promo--alt reveal">
+          <p class="promo__day">Sexta-feira</p>
+          <h3>Limpeza Skin Tech</h3>
+          <ul>
+            <li>Protocolo com extração por equipamento — <em>sem extração manual</em></li>
+            <li><s>R$ 260</s> <strong>R$ 189</strong></li>
+          </ul>
+          <small>Valor para pagamento à vista em dinheiro ou Pix.</small>
+          <a class="btn btn--light btn--sm" data-wa="Olá! Quero agendar a Limpeza Skin Tech de sexta-feira." href="#">Quero a Skin Tech</a>
+        </article>
+        <article class="promo promo--gift reveal">
+          <p class="promo__day">Presente perfeito</p>
+          <h3>Dê uma pausa de presente</h3>
+          <p>Aniversário, Dia das Mães, data especial ou “de mim para mim”: uma experiência no Spa é um presente inesquecível.</p>
+          <a class="btn btn--light btn--sm" data-wa="Olá! Quero presentear alguém com uma experiência no Spa. Como funciona?" href="#">Quero presentear</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="section catalog" id="catalogo">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Catálogo completo</p>
+          <h2 class="title">Monte o seu momento de cuidado</h2>
+          <p class="section__sub">Adicione os tratamentos à sua seleção e envie tudo de uma vez pelo WhatsApp para agendar.</p>
+        </div>
+
+        <div class="tabs reveal" role="tablist">
+          <button class="tab is-active" role="tab" data-tab="spa" aria-selected="true">Spa <small>Sala 212</small></button>
+          <button class="tab" role="tab" data-tab="estetica" aria-selected="false">Estética <small>Sala 1402</small></button>
+        </div>
+
+        <div class="chips" id="chips" aria-label="Categorias"></div>
+        <div class="cards" id="cards"></div>
+
+        <!-- Laser calculator (Estética) -->
+        <div class="laser" id="laser" hidden>
+          <div class="laser__head">
+            <div>
+              <p class="eyebrow">Depilação a laser</p>
+              <h3 class="title title--sm">Monte sua sessão de laser</h3>
+              <p>Tecnologia avançada e protocolos personalizados para cada tipo de pele. Selecione as áreas e veja o valor na hora.</p>
+            </div>
+            <img src="assets/img/laser.webp" alt="Depilação a laser" loading="lazy" />
+          </div>
+          <div class="laser__areas" id="laserAreas"></div>
+          <div class="laser__total">
+            <div><span>Sessão avulsa · <b id="laserCount">0</b> área(s)</span><strong id="laserSum">R$ 0</strong></div>
+            <button class="btn btn--primary btn--sm" id="laserAdd" disabled>Adicionar à seleção</button>
+          </div>
+          <h4 class="laser__sub">Combos com desconto</h4>
+          <div class="laser__combos" id="laserCombos"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INDIQUE E GANHE ============ -->
+    <section class="section refer" id="indique">
+      <div class="container refer__grid">
+        <div class="refer__copy">
+          <p class="eyebrow eyebrow--light reveal">Programa de indicações</p>
+          <h2 class="title title--light reveal">Indique e ganhe <em>cashback</em></h2>
+          <p class="reveal">Indique amigos e familiares para nossos procedimentos e ganhe cashback para usar no Spa &amp; Estética. <strong>Quanto mais você indica, mais você ganha!</strong></p>
+          <div class="refer__rates">
+            <div class="rate reveal"><strong>10%</strong><span>de cashback indicando alguém para a <b>depilação a laser</b></span></div>
+            <div class="rate reveal"><strong>15%</strong><span>de cashback indicando <b>outros procedimentos estéticos</b></span></div>
+          </div>
+          <ul class="perks">
+            <li class="reveal"><b>Sem limite</b> Quanto mais indica, mais acumula.</li>
+            <li class="reveal"><b>Flexível</b> Use no Spa ou na Estética.</li>
+            <li class="reveal"><b>Válido por 2 meses</b> Prazo para usar o cashback.</li>
+            <li class="reveal"><b>Ajude amigos</b> Compartilhe tratamento de qualidade.</li>
+          </ul>
+        </div>
+
+        <form class="refer__form reveal" id="referForm" novalidate>
+          <h3>Fazer uma indicação</h3>
+          <p class="form__hint">Preencha e envie para a clínica pelo WhatsApp. Leva menos de 1 minuto.</p>
+          <fieldset>
+            <legend>Seus dados</legend>
+            <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Como você se chama?" /></label>
+            <label>Seu WhatsApp<input name="tel" required inputmode="tel" autocomplete="tel" placeholder="(38) 9 0000-0000" /></label>
+          </fieldset>
+          <fieldset>
+            <legend>Quem você indica</legend>
+            <label>Nome da pessoa<input name="amigo" required placeholder="Nome de quem você indica" /></label>
+            <label>WhatsApp da pessoa<input name="amigoTel" required inputmode="tel" placeholder="(38) 9 0000-0000" /></label>
+            <label>Interesse
+              <select name="proc">
+                <option value="Depilação a laser">Depilação a laser (10%)</option>
+                <option value="Procedimento estético">Procedimento estético (15%)</option>
+                <option value="Spa / Head Spa">Spa / Head Spa</option>
+                <option value="Ainda não sabe">Ainda não sabe</option>
+              </select>
+            </label>
+          </fieldset>
+          <p class="form__error" id="referError" role="alert"></p>
+          <button class="btn btn--primary btn--block" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><use href="#i-wa"/></svg> Enviar indicação</button>
+          <button class="btn btn--ghost btn--block" type="button" id="shareFriend">Convidar a pessoa direto pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="about__arch"><img src="assets/img/emili.webp" alt="Emili Guedes" loading="lazy" /></div>
+          <img class="about__sign" src="assets/img/logo.webp" alt="" loading="lazy" />
+        </div>
+        <div class="about__copy">
+          <p class="eyebrow reveal">Se cuidar faz bem</p>
+          <h2 class="title reveal">Cuidado que começa com uma avaliação só sua</h2>
+          <p class="reveal">Na Estética Emili Guedes, cada atendimento parte de uma <strong>avaliação personalizada</strong>, que identifica sua condição única e traça um plano individualizado.</p>
+          <p class="reveal">Entendemos que cuidar de si é um gesto de amor-próprio: uma pele saudável, um corpo alinhado e uma mente relaxada refletem na maneira como nos vemos — e como somos vistos. Investir no bem-estar é resgatar a confiança, transformando um simples ritual de beleza em um momento de conexão consigo mesma.</p>
+          <div class="about__stats">
+            <div class="reveal"><strong>1º</strong><span>Head Spa de Montes Claros</span></div>
+            <div class="reveal"><strong>5,0★</strong><span>121 avaliações no Google</span></div>
+            <div class="reveal"><strong>21 mil</strong><span>seguidoras no Instagram</span></div>
+          </div>
+          <p class="about__exclusive reveal">Protocolos exclusivos criados por Emili Guedes: <b>MACI</b> (clareamento íntimo avançado) e <b>Método Koreano</b>.</p>
+        </div>
+      </div>
+      <div class="gallery container">
+        <img src="assets/img/recepcao.webp" alt="Espaço do spa" loading="lazy" class="reveal" />
+        <img src="assets/img/combo2.webp" alt="Clientes no escalda-pés" loading="lazy" class="reveal" />
+        <img src="assets/img/sala2.webp" alt="Sala de tratamento" loading="lazy" class="reveal" />
+        <img src="assets/img/combo1.webp" alt="Cliente no ritual do spa" loading="lazy" class="reveal" />
+        <img src="assets/img/sala4.webp" alt="Cabine do Head Spa" loading="lazy" class="reveal" />
+      </div>
+    </section>
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="section reviews" id="avaliacoes">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Quem viveu, recomenda</p>
+          <h2 class="title">5,0 de 5 no Google</h2>
+          <p class="section__sub">121 avaliações — todas nota máxima.</p>
+        </div>
+        <div class="reviews__grid">
+          <figure class="review reveal">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>“Amei, que experiência incrível! Foi o meu presente de aniversário de mim para mim! Recomendo a todas e todos a tirar esse tempinho no dia a dia tão corrido para relaxar.”</blockquote>
+            <figcaption>Ana Luiza G.</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>“Muito mais do que transformar minha aparência, ela transformou minha autoestima. Cada detalhe do seu trabalho demonstra carinho, dedicação e profissionalismo.”</blockquote>
+            <figcaption>Evelyn V.</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>“Clínica maravilhosa. Sempre sou muito bem recebida e muito bem atendida. A Emili, sem palavras. Sempre busca inovação para nós, suas clientes.”</blockquote>
+            <figcaption>Pricila C.</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="review__stars">★★★★★</div>
+            <blockquote>“Faço laser e é o melhor da cidade, a limpeza de pele não tem igual.”</blockquote>
+            <figcaption>Cliente no Google</figcaption>
+          </figure>
+        </div>
+        <div class="center reveal"><a class="btn btn--ghost" href="https://maps.app.goo.gl/jQwELBGYkewMr4Hi7" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section contact" id="contato">
+      <div class="container contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow reveal">Visite-nos</p>
+          <h2 class="title reveal">Pronta para começar?</h2>
+          <ul class="contact__list">
+            <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>Edifício Absoluto</b><br />R. Tupinambás, 13 — Melo, Montes Claros/MG<br /><small>Spa: Sala 212 · Estética: Sala 1402</small></div></li>
+            <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18.5 5.3 15A7.5 7.5 0 1 1 8.6 18l-4.6.5Z"/></svg></span><div><b>WhatsApp</b><br /><a data-wa="Olá! Vim pelo site e gostaria de mais informações." href="#">(38) 9 9225-0751</a></div></li>
+            <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></span><div><b>Instagram</b><br /><a href="https://www.instagram.com/emiliguedespaestetica" target="_blank" rel="noopener">@emiliguedespaestetica</a></div></li>
+            <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><b>Atendimento com hora marcada</b><br /><small>Consulte disponibilidade pelo WhatsApp</small></div></li>
+          </ul>
+          <div class="contact__cta reveal">
+            <a class="btn btn--primary" data-wa="Olá! Vim pelo site e gostaria de agendar um horário." href="#"><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><use href="#i-wa"/></svg> Agendar agora</a>
+            <a class="btn btn--ghost" href="https://maps.app.goo.gl/jQwELBGYkewMr4Hi7" target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+        <div class="contact__map reveal">
+          <iframe title="Mapa — Emili Guedes Spa & Estética" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Emili%20Guedes%20Spa%20%26%20Est%C3%A9tica%2C%20R.%20Tupinamb%C3%A1s%2C%2013%2C%20Montes%20Claros&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="assets/img/logo.webp" alt="Emili Guedes Spa & Estética" class="footer__logo" />
+      <p>Uma pausa para cuidar de você: da cabeça aos pés.</p>
+      <p class="footer__small">© <span id="year"></span> Emili Guedes Spa &amp; Estética · Montes Claros/MG · Valores sujeitos a alteração sem aviso prévio.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" data-wa="Olá! Vim pelo site e gostaria de agendar um horário." href="#" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- Cart drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close></div>
+    <aside class="drawer__panel" role="dialog" aria-label="Minha seleção">
+      <header class="drawer__head">
+        <h3>Minha seleção</h3>
+        <button class="icon-btn" data-close aria-label="Fechar">✕</button>
+      </header>
+      <div class="drawer__body" id="cartList"></div>
+      <footer class="drawer__foot">
+        <div class="drawer__total"><span>Valor estimado</span><strong id="cartTotal">R$ 0</strong></div>
+        <label class="drawer__name">Seu nome (opcional)<input id="cartName" placeholder="Para personalizar a mensagem" /></label>
+        <button class="btn btn--primary btn--block" id="cartSend" disabled><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><use href="#i-wa"/></svg> Agendar pelo WhatsApp</button>
+        <small>Os valores são uma estimativa com base no catálogo. A confirmação é feita pela equipe no WhatsApp.</small>
+      </footer>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.17 8.17 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  </svg>
+
+  <script src="app.js?v=5" defer></script>
+</body>
+</html>
