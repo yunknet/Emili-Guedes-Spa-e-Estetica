@@ -172,7 +172,7 @@ button, input, select { font: inherit; }
 
 /* ---------- Promos ---------- */
 .promos { padding-top: 0; background: var(--sand); }
-.promos__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.promos__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
 .promo { background: var(--green-800); color: var(--white); border-radius: var(--radius-lg); padding: 32px; display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; }
 .promo::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; right: -80px; top: -80px; background: radial-gradient(circle, rgba(184,149,94,.35), transparent 70%); }
 .promo--alt { background: var(--brown); }
@@ -405,3 +405,9 @@ input.is-invalid { border-color: #b4472f; }
   .gallery { gap: 8px; margin-top: 50px; }
   .wa-float { width: 54px; height: 54px; right: 16px; bottom: 16px; }
 }
+
+/* Botões do card: agendar direto + adicionar à seleção */
+.card__btns { display: flex; align-items: center; gap: 8px; }
+.icon-add { width: 40px; height: 40px; flex: none; border-radius: 50%; border: 1.5px solid rgba(15,74,55,.3); background: transparent; color: var(--green-900); font-size: 1.25rem; line-height: 1; cursor: pointer; display: grid; place-items: center; transition: background .25s, color .25s, border-color .25s; }
+.icon-add:hover { border-color: var(--green-800); }
+.icon-add.is-added { background: var(--green-100); border-color: var(--green-800); font-size: 1rem; }

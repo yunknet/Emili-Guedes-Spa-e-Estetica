@@ -7,7 +7,7 @@ const IMG = (n) => `assets/img/${n}.webp`;
 
 const CATALOGO = {
   spa: [
-    { id: "combo-renovacao", cat: "Combos", tag: "Mais completo", img: "combo3", nome: "Combo Renovação",
+    { id: "combo-renovacao", cat: "Combos", tag: "Mais completo", img: "s_renovacao", nome: "Combo Renovação",
       desc: "Uma experiência completa para relaxar da cabeça aos pés. Escolha sua experiência de massagem:",
       inclui: ["Escalda-pés sensorial", "Revitalização facial", "Terapia capilar"],
       opcoes: [
@@ -16,83 +16,83 @@ const CATALOGO = {
         { label: "Massagem terapêutica", dur: "1h50", preco: 459 },
         { label: "Drenagem linfática", dur: "2h40", preco: 490 },
       ] },
-    { id: "combo-harmonia", cat: "Combos", img: "combo1", nome: "Combo Harmonia", dur: "1h15", preco: 309,
+    { id: "combo-harmonia", cat: "Combos", img: "s_harmonia", nome: "Combo Harmonia", dur: "1h15", preco: 309,
       desc: "Ideal para quem precisa de uma pausa na rotina, com relaxamento e renovação.",
       inclui: ["Escalda-pés sensorial", "Revitalização facial", "Terapia capilar com secagem terapêutica"] },
-    { id: "combo-encanto", cat: "Combos", img: "sala4", nome: "Combo Encanto", dur: "1h", preco: 239,
+    { id: "combo-encanto", cat: "Combos", img: "s_encanto", nome: "Combo Encanto", dur: "1h", preco: 239,
       desc: "Perfeito para quem tem pouco tempo, mas valoriza o autocuidado.",
       inclui: ["Revitalização facial", "Terapia capilar com secagem terapêutica"] },
-    { id: "spa-duplo", cat: "Experiências", tag: "A dois", img: "casal", nome: "SPA Duplo", dur: "1h40", preco: 639,
+    { id: "spa-duplo", cat: "Experiências", tag: "A dois", img: "s_duplo", nome: "SPA Duplo", dur: "1h40", preco: 639,
       desc: "O Combo Renovação em dupla: um ritual de amor e presença para transformar o cuidado a dois em memória.",
       inclui: ["Escalda-pés sensorial", "Revitalização facial", "Terapia capilar", "Massagem relaxante"], obs: "Incluso para cada pessoa" },
-    { id: "combo-alegria", cat: "Experiências", tag: "Kids · 6 a 14 anos", img: "kids", nome: "Combo Alegria", dur: "45min", preco: 209,
+    { id: "combo-alegria", cat: "Experiências", tag: "Kids · 6 a 14 anos", img: "s_kids", nome: "Combo Alegria", dur: "45min", preco: 209,
       desc: "Um mini SPA para cuidar, acalmar e encantar os pequenos — com produtos suaves, próprios para crianças.",
       inclui: ["Degustação de bombons", "Escalda-pés", "Hidratação facial", "Hidratação capilar"] },
-    { id: "massagem-relaxante", cat: "Avulsos", img: "massagem", nome: "Massagem Relaxante", preco: 120,
+    { id: "massagem-relaxante", cat: "Avulsos", img: "s_relaxante", nome: "Massagem Relaxante", preco: 120,
       desc: "Alivia tensões, melhora a circulação e proporciona relaxamento profundo para corpo e mente.",
-      inclui: ["Aromaterapia", "Costas", "Ombros", "Braços", "Panturrilhas", "Mãos e pés"] },
-    { id: "massagem-terapeutica", cat: "Avulsos", img: "spapes", nome: "Massagem Terapêutica", preco: 149,
+      inclui: ["Costas", "Ombros", "Braços", "Mãos", "Panturrilhas", "Pés"] },
+    { id: "massagem-terapeutica", cat: "Avulsos", img: "s_terapeutica", nome: "Massagem Terapêutica", preco: 149,
       desc: "Alivia tensões, ativa a circulação, reduz o estresse e promove relaxamento profundo.",
-      inclui: ["Massagem manual", "Ventosaterapia", "Pedras quentes"] },
-    { id: "pedras-quentes", cat: "Avulsos", img: "pedras", nome: "Terapia Pedras Quentes", preco: 129,
+      inclui: ["Massagem manual", "Ventosaterapia", "Pedras quentes", "Aromaterapia"] },
+    { id: "pedras-quentes", cat: "Avulsos", img: "s_pedras", nome: "Terapia Pedras Quentes", preco: 129,
       desc: "Pedras aquecidas que aliviam dores musculares, reduzem o estresse e melhoram a circulação.",
       inclui: ["Massagem manual", "Pedras quentes", "Aromaterapia"] },
-    { id: "spa-pes", cat: "Avulsos", img: "combo2", nome: "Spa dos Pés", preco: 100,
+    { id: "spa-pes", cat: "Avulsos", img: "s_spa_pes", nome: "Spa dos Pés", preco: 100,
       desc: "Escalda-pés aromático, esfoliação suave e hidratação profunda: leveza e bem-estar para os seus pés.",
       inclui: ["Escalda-pés aromático", "Esfoliação suave", "Hidratação profunda"] },
-    { id: "drenagem-spa", cat: "Avulsos", img: "drenagem", nome: "Drenagem Linfática", preco: 140,
+    { id: "drenagem-spa", cat: "Avulsos", img: "s_drenagem_spa", nome: "Drenagem Linfática", preco: 140,
       desc: "Técnica suave que estimula o sistema linfático, reduz o inchaço e promove leveza." },
-    { id: "terapia-capilar", cat: "Avulsos", img: "capilar2", nome: "Terapia Capilar", preco: 169,
+    { id: "terapia-capilar", cat: "Avulsos", img: "s_terapia_capilar", nome: "Terapia Capilar", preco: 169,
       desc: "Tecnologia e ativos para a saúde do couro cabeludo e fios mais fortes e saudáveis.",
       inclui: ["Alta frequência", "Limpeza capilar", "Vapor de ozônio", "Massagem ombros e pescoço", "Secagem terapêutica"] },
-    { id: "revitalizacao-facial", cat: "Avulsos", img: "facial_geo", nome: "Revitalização Facial", preco: 109,
+    { id: "revitalizacao-facial", cat: "Avulsos", img: "s_revitalizacao", nome: "Revitalização Facial", preco: 109,
       desc: "Revitaliza, nutre e hidrata a pele, com mais firmeza e efeito lifting imediato. Com geoterapia e massagem.",
       inclui: ["Esfoliação", "Nutrição", "Hidratação profunda", "Massagem relaxante"] },
   ],
   estetica: [
-    { id: "limpeza-convencional", cat: "Limpezas de pele", img: "limpeza", nome: "Limpeza de Pele Convencional",
+    { id: "limpeza-convencional", cat: "Limpezas de pele", img: "e_limpeza", nome: "Limpeza de Pele Convencional",
       desc: "Remove cravos, mílios e células mortas, deixando a pele mais limpa, uniforme e saudável. Pode incluir peeling de diamante e ledterapia.",
       opcoes: [ { label: "Com a Emili", preco: 160 }, { label: "Com a equipe da Emili", preco: 130 } ],
       obs: "Quartas: R$ 110 com a equipe (à vista, em dinheiro)" },
-    { id: "limpeza-4d", cat: "Limpezas de pele", img: "limpeza4d", nome: "Limpeza de Pele 4D",
+    { id: "limpeza-4d", cat: "Limpezas de pele", img: "e_limpeza4d", nome: "Limpeza de Pele 4D",
       desc: "Sucção profunda, peeling de diamante e tecnologias que uniformizam, controlam a oleosidade e melhoram a firmeza. Finaliza com ledterapia.",
       opcoes: [ { label: "Com a Emili", preco: 200 }, { label: "Com a equipe da Emili", preco: 170 } ],
       obs: "Quartas: R$ 140 com a equipe (à vista, em dinheiro)" },
-    { id: "skin-tech", cat: "Limpezas de pele", tag: "Sexta · promo", hot: true, img: "skintech", nome: "Limpeza Skin Tech", de: 260, preco: 189,
+    { id: "skin-tech", cat: "Limpezas de pele", tag: "Sexta · promo", hot: true, img: "e_skintech", nome: "Limpeza Skin Tech", de: 260, preco: 189,
       desc: "Protocolo moderno com extração por equipamento, sem extração manual: poros limpos, menos cravos, mais viço e luminosidade.",
       obs: "Valor promocional às sextas, à vista (dinheiro ou Pix)" },
-    { id: "dermaplaning", cat: "Limpezas de pele", img: "pele", nome: "Adicional Dermaplaning", preco: 50,
+    { id: "dermaplaning", cat: "Limpezas de pele", img: "e_dermaplaning", nome: "Adicional Dermaplaning", preco: 50,
       desc: "Adicione o dermaplaning a qualquer uma das limpezas.", obs: "Às quartas: + R$ 30" },
-    { id: "peeling-mar-morto", cat: "Peelings", tag: "Incluso pós-peeling", img: "marmorto", nome: "Peeling do Mar Morto",
+    { id: "peeling-mar-morto", cat: "Peelings", tag: "Incluso pós-peeling", img: "e_marmorto", nome: "Peeling do Mar Morto",
       desc: "100% natural, com descamação de 3 a 5 dias. Indicado para manchas de acne: pele mais clara, uniforme e viçosa.",
       opcoes: [ { label: "Facial", preco: 390 }, { label: "Costas", preco: 650 } ] },
-    { id: "peeling-evolution", cat: "Peelings", img: "evolution", nome: "Peeling Evolution", preco: 800, unidade: "3 sessões",
+    { id: "peeling-evolution", cat: "Peelings", img: "e_evolution", nome: "Peeling Evolution", preco: 800, unidade: "3 sessões",
       desc: "Clareia melasmas e manchas de acne, rejuvenesce e uniformiza o tom. Aplicação por 3 dias com cuidados em casa." },
-    { id: "peeling-diamante", cat: "Peelings", img: "diamante", nome: "Peeling de Diamante", preco: 130, unidade: "por sessão",
+    { id: "peeling-diamante", cat: "Peelings", img: "e_diamante", nome: "Peeling de Diamante", preco: 130, unidade: "por sessão",
       desc: "Esfoliação com ponteira diamantada a vácuo. Melhora a textura, estimula colágeno e suaviza poros. Indolor, sem descamação." },
-    { id: "peeling-quimico", cat: "Peelings", img: "quimico", nome: "Peeling Químico", preco: 130, unidade: "por sessão",
+    { id: "peeling-quimico", cat: "Peelings", img: "e_quimico", nome: "Peeling Químico", preco: 130, unidade: "por sessão",
       desc: "Ácidos que renovam as camadas da pele, tratando manchas, acne e sinais de envelhecimento." },
-    { id: "acne", cat: "Faciais", img: "acne", nome: "Acne e Cicatrizes", preco: 1200, apartir: true,
+    { id: "acne", cat: "Faciais", img: "e_acne", nome: "Acne e Cicatrizes", preco: 1200, apartir: true,
       desc: "Programa personalizado para tratar espinhas e marcas, com resultados visíveis na textura da pele." },
-    { id: "melasma", cat: "Faciais", img: "melasma", nome: "Tratamento para Melasma", preco: 800, apartir: true,
+    { id: "melasma", cat: "Faciais", img: "e_melasma", nome: "Tratamento para Melasma", preco: 800, apartir: true,
       desc: "Uniformização da pele e clareamento de manchas escuras com tecnologias e ativos específicos." },
-    { id: "verrugas", cat: "Faciais", img: "verrugas", nome: "Cauterização de Verrugas", preco: 180, apartir: true,
+    { id: "verrugas", cat: "Faciais", img: "e_verrugas", nome: "Cauterização de Verrugas", preco: 180, apartir: true,
       desc: "Procedimento rápido e eficaz para remover pequenas verrugas da face e pescoço com jato de plasma." },
-    { id: "metodo-koreano", cat: "Faciais", tag: "Exclusivo", hot: true, img: "koreano", nome: "Método Koreano", preco: 1987,
+    { id: "metodo-koreano", cat: "Faciais", tag: "Exclusivo", hot: true, img: "e_koreano", nome: "Método Koreano", preco: 1987,
       desc: "Protocolo exclusivo que associa tecnologias de estímulo de colágeno ao peeling coreano: pele lisa, poros menos aparentes, firmeza e efeito lifting.",
       inclui: ["4 sessões de tecnologias", "4 sessões de peeling coreano"] },
-    { id: "hifu", cat: "HIFU", tag: "Efeito lifting", img: "hifu", nome: "HIFU — Ultrassom Microfocado",
+    { id: "hifu", cat: "HIFU", tag: "Efeito lifting", img: "e_hifu", nome: "HIFU — Ultrassom Microfocado",
       desc: "Efeito lifting imediato e progressivo, estimulando colágeno e elastina. Melhora flacidez e define o contorno facial, sem alterar suas expressões.",
       opcoes: [ { label: "Rosto + pescoço + papada", preco: 1500 }, { label: "Rosto", preco: 1000 }, { label: "Papada", preco: 598 }, { label: "Pescoço", preco: 598 } ],
       obs: "1 sessão · retorno em 3 meses" },
-    { id: "maci", cat: "MACI", tag: "Protocolo exclusivo", hot: true, img: "maci", nome: "MACI — Clareamento Íntimo",
+    { id: "maci", cat: "MACI", tag: "Protocolo exclusivo", hot: true, img: "e_maci", nome: "MACI — Clareamento Íntimo",
       desc: "Método avançado criado por Emili Guedes para uniformizar o tom, clarear e melhorar o aspecto das regiões íntimas. Inclui produto home care.",
       opcoes: [ { label: "Axila", dur: "8 sessões", preco: 980 }, { label: "Virilha completa", dur: "8 sessões", preco: 1400 }, { label: "Interno de coxas", dur: "8 sessões", preco: 1400 }, { label: "Bumbum", dur: "4 sessões", preco: 850 } ] },
-    { id: "drenagem", cat: "Corporais", img: "drenagem", nome: "Drenagem Linfática", tag: "Método Renata França", preco: 150, unidade: "por sessão",
+    { id: "drenagem", cat: "Corporais", img: "e_drenagem", nome: "Drenagem Linfática", tag: "Método Renata França", preco: 150, unidade: "por sessão",
       desc: "Desinchaço, melhora da circulação e contorno corporal, com resultados já nas primeiras sessões." },
-    { id: "vasinhos", cat: "Corporais", img: "vasinhos", nome: "Aplicação de Vasinhos", preco: 150, unidade: "por sessão",
+    { id: "vasinhos", cat: "Corporais", img: "e_vasinhos", nome: "Aplicação de Vasinhos", preco: 150, unidade: "por sessão",
       desc: "Elimina microvasos visíveis (telangiectasias), especialmente nas pernas, deixando a pele mais uniforme." },
-    { id: "foliculite", cat: "Corporais", img: "foliculite", nome: "Foliculite Corporal", preco: 850,
+    { id: "foliculite", cat: "Corporais", img: "e_foliculite", nome: "Foliculite Corporal", preco: 850,
       desc: "Trata a inflamação dos folículos (bolinhas e vermelhidão em glúteos, pernas e costas), acalma e reduz marcas." },
   ],
 };
@@ -268,7 +268,10 @@ function cardHTML(item, i) {
       ${item.obs ? `<p class="card__desc"><small>✦ ${esc(item.obs)}</small></p>` : ""}
       <div class="card__foot">
         ${priceBlock}
-        <button class="btn btn--sm add-btn ${added ? "is-added" : ""}" data-add="${item.id}">${added ? "Na seleção ✓" : "Adicionar"}</button>
+        <div class="card__btns">
+          <button class="icon-add ${added ? "is-added" : ""}" data-add="${item.id}" aria-label="Adicionar ${esc(item.nome)} à minha seleção" title="Adicionar à minha seleção">${added ? "✓" : "+"}</button>
+          <button class="btn btn--sm" data-book="${item.id}">Agendar</button>
+        </div>
       </div>
     </div>
   </article>`;
@@ -294,22 +297,33 @@ $("#cards").addEventListener("change", (e) => {
   const btn = card.querySelector("[data-add]");
   const added = cart.some((c) => c.key === `${item.id}:${e.target.value}`);
   btn.classList.toggle("is-added", added);
-  btn.textContent = added ? "Na seleção ✓" : "Adicionar";
+  btn.textContent = added ? "✓" : "+";
 });
 
-$("#cards").addEventListener("click", (e) => {
-  const btn = e.target.closest("[data-add]");
-  if (!btn) return;
-  const item = itemById(btn.dataset.add);
-  let entry;
+function entryFor(item) {
   if (item.opcoes) {
     const idx = +(document.querySelector(`input[name="opt-${item.id}"]:checked`)?.value || 0);
     const o = item.opcoes[idx];
-    entry = { key: `${item.id}:${idx}`, nome: item.nome, detalhe: [o.label, o.dur].filter(Boolean).join(" · "), preco: o.preco, img: item.img };
-  } else {
-    entry = { key: item.id, nome: item.nome, detalhe: item.unidade || (item.dur ? `Duração ${item.dur}` : item.cat), preco: item.preco, img: item.img, apartir: !!item.apartir };
+    return { key: `${item.id}:${idx}`, nome: item.nome, detalhe: [o.label, o.sub, o.dur].filter(Boolean).join(" · "), preco: o.preco, img: item.img, obs: item.obs };
   }
-  if (addToCart(entry)) { btn.classList.add("is-added"); btn.textContent = "Na seleção ✓"; }
+  return { key: item.id, nome: item.nome, detalhe: item.unidade || (item.dur ? `Duração ${item.dur}` : item.cat), preco: item.preco, img: item.img, apartir: !!item.apartir, obs: item.obs };
+}
+
+const AREA = { spa: "Spa (Sala 212)", estetica: "Estética (Sala 1402)" };
+function bookNow(e, area) {
+  const nome = $("#cartName")?.value.trim();
+  const msg = `Olá! ${nome ? `Meu nome é ${nome}. ` : ""}Vim pelo site e escolhi este serviço:\n\n*${e.nome}*${e.detalhe ? `\n${e.detalhe}` : ""}\nValor: ${e.apartir ? "a partir de " : ""}${brl(e.preco)}${e.obs ? ` (${e.obs})` : ""}\nÁrea: ${area}\n\nGostaria de agendar. Quais horários vocês têm disponíveis?`;
+  window.open(waLink(msg), "_blank", "noopener");
+}
+
+$("#cards").addEventListener("click", (e) => {
+  const book = e.target.closest("[data-book]");
+  if (book) { bookNow(entryFor(itemById(book.dataset.book)), AREA[currentTab]); return; }
+  const btn = e.target.closest("[data-add]");
+  if (!btn) return;
+  const item = itemById(btn.dataset.add);
+  const entry = entryFor(item);
+  if (addToCart(entry)) { btn.classList.add("is-added"); btn.textContent = "✓"; }
 });
 
 $("#chips").addEventListener("click", (e) => {
@@ -335,7 +349,7 @@ $("#laserCombos").innerHTML = LASER_COMBOS.map((c, i) => `
     <span class="lcombo__who">${c.who}</span>
     <span class="lcombo__areas">${c.areas}</span>
     <div class="lcombo__row"><div><s>${brl(c.de)}</s><strong>${brl(c.por)}</strong></div>
-    <button class="btn btn--sm btn--ghost" data-combo="${i}">Adicionar</button></div>
+    <div class="card__btns"><button class="icon-add" data-combo="${i}" aria-label="Adicionar à minha seleção" title="Adicionar à minha seleção">+</button><button class="btn btn--sm" data-combo-book="${i}">Agendar</button></div></div>
   </div>`).join("");
 
 function laserSelection() { return $$("#laserAreas input:checked").map((i) => LASER_AREAS[+i.value]); }
@@ -344,20 +358,27 @@ $("#laserAreas").addEventListener("change", () => {
   $("#laserCount").textContent = sel.length;
   $("#laserSum").textContent = brl(sel.reduce((s, a) => s + a[1], 0));
   $("#laserAdd").disabled = !sel.length;
+  $("#laserBook").disabled = !sel.length;
+});
+$("#laserBook").addEventListener("click", () => {
+  const sel = laserSelection();
+  bookNow({ nome: "Depilação a laser — sessão avulsa", detalhe: "Áreas: " + sel.map((a) => a[0]).join(", "), preco: sel.reduce((s, a) => s + a[1], 0) }, AREA.estetica);
 });
 $("#laserAdd").addEventListener("click", () => {
   const sel = laserSelection();
   const areas = sel.map((a) => a[0]).join(", ");
-  if (addToCart({ key: "laser:" + areas, nome: "Depilação a laser", detalhe: areas, preco: sel.reduce((s, a) => s + a[1], 0), img: "laser" })) {
+  if (addToCart({ key: "laser:" + areas, nome: "Depilação a laser", detalhe: areas, preco: sel.reduce((s, a) => s + a[1], 0), img: "e_laser" })) {
     $$("#laserAreas input").forEach((i) => (i.checked = false));
     $("#laserAreas").dispatchEvent(new Event("change"));
   }
 });
 $("#laserCombos").addEventListener("click", (e) => {
+  const bk = e.target.closest("[data-combo-book]");
+  if (bk) { const c = LASER_COMBOS[+bk.dataset.comboBook]; bookNow({ nome: `Depilação a laser — ${c.who}`, detalhe: c.areas, preco: c.por }, AREA.estetica); return; }
   const b = e.target.closest("[data-combo]");
   if (!b) return;
   const c = LASER_COMBOS[+b.dataset.combo];
-  addToCart({ key: "lasercombo:" + b.dataset.combo, nome: `Laser ${c.who}`, detalhe: c.areas, preco: c.por, img: c.who.startsWith("Masc") ? "laser_masc" : "laser" });
+  addToCart({ key: "lasercombo:" + b.dataset.combo, nome: `Laser ${c.who}`, detalhe: c.areas, preco: c.por, img: c.who.startsWith("Masc") ? "e_laser_masc" : "e_laser_fem" });
 });
 
 /* ---------- Indique e Ganhe ---------- */

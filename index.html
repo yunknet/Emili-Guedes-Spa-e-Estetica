@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=7" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -117,7 +117,7 @@
             </div>
           </a>
           <a href="#catalogo" class="world reveal" data-open-tab="estetica">
-            <img src="assets/img/limpeza.webp" alt="Limpeza de pele" loading="lazy" />
+            <img src="assets/img/e_limpeza.webp" alt="Limpeza de pele" loading="lazy" />
             <div class="world__body">
               <span class="world__tag">Sala 1402</span>
               <h3>Estética</h3>
@@ -134,7 +134,7 @@
       <div class="container headspa__grid">
         <div class="headspa__media reveal">
           <img class="headspa__img1" src="assets/img/sala3.webp" alt="Cabine de Head Spa" loading="lazy" />
-          <img class="headspa__img2" src="assets/img/capilar.webp" alt="Terapia capilar no Head Spa" loading="lazy" />
+          <img class="headspa__img2" src="assets/img/s_terapia_capilar.webp" alt="Terapia capilar no Head Spa" loading="lazy" />
         </div>
         <div class="headspa__copy">
           <p class="eyebrow reveal">A experiência</p>
@@ -175,12 +175,6 @@
           <small>Valor para pagamento à vista em dinheiro ou Pix.</small>
           <a class="btn btn--light btn--sm" data-wa="Olá! Quero agendar a Limpeza Skin Tech de sexta-feira." href="#">Quero a Skin Tech</a>
         </article>
-        <article class="promo promo--gift reveal">
-          <p class="promo__day">Presente perfeito</p>
-          <h3>Dê uma pausa de presente</h3>
-          <p>Aniversário, Dia das Mães, data especial ou “de mim para mim”: uma experiência no Spa é um presente inesquecível.</p>
-          <a class="btn btn--light btn--sm" data-wa="Olá! Quero presentear alguém com uma experiência no Spa. Como funciona?" href="#">Quero presentear</a>
-        </article>
       </div>
     </section>
 
@@ -190,7 +184,7 @@
         <div class="section__head reveal">
           <p class="eyebrow">Catálogo completo</p>
           <h2 class="title">Monte o seu momento de cuidado</h2>
-          <p class="section__sub">Adicione os tratamentos à sua seleção e envie tudo de uma vez pelo WhatsApp para agendar.</p>
+          <p class="section__sub">Toque em <b>Agendar</b> para falar no WhatsApp sobre o serviço escolhido, ou use o <b>+</b> para juntar vários e enviar tudo de uma vez.</p>
         </div>
 
         <div class="tabs reveal" role="tablist">
@@ -209,12 +203,12 @@
               <h3 class="title title--sm">Monte sua sessão de laser</h3>
               <p>Tecnologia avançada e protocolos personalizados para cada tipo de pele. Selecione as áreas e veja o valor na hora.</p>
             </div>
-            <img src="assets/img/laser.webp" alt="Depilação a laser" loading="lazy" />
+            <img src="assets/img/e_laser.webp" alt="Depilação a laser" loading="lazy" />
           </div>
           <div class="laser__areas" id="laserAreas"></div>
           <div class="laser__total">
             <div><span>Sessão avulsa · <b id="laserCount">0</b> área(s)</span><strong id="laserSum">R$ 0</strong></div>
-            <button class="btn btn--primary btn--sm" id="laserAdd" disabled>Adicionar à seleção</button>
+            <div class="card__btns"><button class="btn btn--ghost btn--sm" id="laserAdd" disabled>+ Seleção</button><button class="btn btn--primary btn--sm" id="laserBook" disabled>Agendar no WhatsApp</button></div>
           </div>
           <h4 class="laser__sub">Combos com desconto</h4>
           <div class="laser__combos" id="laserCombos"></div>
@@ -284,7 +278,7 @@
           <div class="about__stats">
             <div class="reveal"><strong>1º</strong><span>Head Spa de Montes Claros</span></div>
             <div class="reveal"><strong>5,0★</strong><span>121 avaliações no Google</span></div>
-            <div class="reveal"><strong>21 mil</strong><span>seguidoras no Instagram</span></div>
+            <div class="reveal"><strong>21 mil</strong><span>seguidores no Instagram</span></div>
           </div>
           <p class="about__exclusive reveal">Protocolos exclusivos criados por Emili Guedes: <b>MACI</b> (clareamento íntimo avançado) e <b>Método Koreano</b>.</p>
         </div>
@@ -342,7 +336,7 @@
             <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>Edifício Absoluto</b><br />R. Tupinambás, 13 — Melo, Montes Claros/MG<br /><small>Spa: Sala 212 · Estética: Sala 1402</small></div></li>
             <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18.5 5.3 15A7.5 7.5 0 1 1 8.6 18l-4.6.5Z"/></svg></span><div><b>WhatsApp</b><br /><a data-wa="Olá! Vim pelo site e gostaria de mais informações." href="#">(38) 9 9225-0751</a></div></li>
             <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></span><div><b>Instagram</b><br /><a href="https://www.instagram.com/emiliguedespaestetica" target="_blank" rel="noopener">@emiliguedespaestetica</a></div></li>
-            <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><b>Atendimento com hora marcada</b><br /><small>Consulte disponibilidade pelo WhatsApp</small></div></li>
+            <li class="reveal"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><div><b>Horários</b><br /><small>Consulte a disponibilidade pelo WhatsApp</small></div></li>
           </ul>
           <div class="contact__cta reveal">
             <a class="btn btn--primary" data-wa="Olá! Vim pelo site e gostaria de agendar um horário." href="#"><svg viewBox="0 0 24 24" aria-hidden="true" class="ico-wa"><use href="#i-wa"/></svg> Agendar agora</a>
@@ -394,6 +388,6 @@
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.17 8.17 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
   </svg>
 
-  <script src="app.js?v=5" defer></script>
+  <script src="app.js?v=7" defer></script>
 </body>
 </html>
