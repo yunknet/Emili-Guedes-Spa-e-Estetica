@@ -30,3 +30,11 @@ O número do WhatsApp fica na constante `WHATSAPP`.
 
 Funciona em qualquer hospedagem estática. Para o GitHub Pages:
 Settings → Pages → Deploy from a branch → `main` / root.
+
+## Deploy no Easypanel
+
+1. Crie um serviço do tipo **App**.
+2. Em **Source**, escolha **GitHub**: repositório `yunknet/Emili-Guedes-Spa-e-Estetica`, branch `main`, caminho `/`.
+3. Em **Build**, escolha **Dockerfile** (arquivo `Dockerfile`, já na raiz).
+4. Em **Domains**, aponte o domínio para a **porta 80**.
+5. Clique em **Deploy**. Ative o auto deploy para publicar a cada envio ao GitHub.
