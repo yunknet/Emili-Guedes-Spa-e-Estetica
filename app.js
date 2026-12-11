@@ -6,94 +6,101 @@ const WHATSAPP = "5538992250751";
 const IMG = (n) => `assets/img/${n}.webp`;
 
 const CATALOGO = {
+  /* Textos, preços e durações copiados dos catálogos oficiais (Canva):
+     emiliguedespaestetica.my.canva.site/headspa e /clinicaestetica */
   spa: [
-    { id: "combo-renovacao", cat: "Combos", tag: "Mais completo", img: "s_renovacao", nome: "Combo Renovação",
-      desc: "Uma experiência completa para relaxar da cabeça aos pés. Escolha sua experiência de massagem:",
-      inclui: ["Escalda-pés sensorial", "Revitalização facial", "Terapia capilar"],
+    { id: "combo-renovacao", cat: "Combos", img: "s_renovacao", nome: "Combo Renovação",
+      desc: "Uma experiência completa para relaxar da cabeça aos pés.",
+      inclui: ["Escalda-pés revigorante, acompanhado de sua escolha sensorial.", "Revitalização facial com esfoliação, nutrição, hidratação e massagem.", "Terapia capilar com limpeza, hidratação profunda, massagem e secagem terapêutica."],
+      escolha: "Escolha sua experiência de massagem:",
       opcoes: [
-        { label: "Massagem relaxante", sub: "costas, braços, ombros e panturrilhas", dur: "1h40", preco: 369 },
-        { label: "Massagem com pedras quentes", dur: "1h50", preco: 439 },
-        { label: "Massagem terapêutica", dur: "1h50", preco: 459 },
-        { label: "Drenagem linfática", dur: "2h40", preco: 490 },
+        { label: "Massagem relaxante costas, braços, ombros e panturrilhas no combo", dur: "Duração: 1h40min", preco: 369 },
+        { label: "Massagem com pedras quentes no combo", dur: "Duração: 1h50min", preco: 439 },
+        { label: "Massagem terapêutica no combo", dur: "Duração: 1h50min", preco: 459 },
+        { label: "Drenagem linfática no combo", dur: "Duração: 2h40min", preco: 490 },
       ] },
-    { id: "combo-harmonia", cat: "Combos", img: "s_harmonia", nome: "Combo Harmonia", dur: "1h15", preco: 309,
+    { id: "combo-harmonia", cat: "Combos", img: "s_harmonia", nome: "Combo Harmonia", dur: "1h15min", preco: 309,
       desc: "Ideal para quem precisa de uma pausa na rotina, com relaxamento e renovação.",
-      inclui: ["Escalda-pés sensorial", "Revitalização facial", "Terapia capilar com secagem terapêutica"] },
+      inclui: ["Escalda-pés revigorante, acompanhado de sua escolha sensorial.", "Revitalização facial com esfoliação, nutrição, hidratação e massagem.", "Terapia capilar com limpeza, hidratação profunda, massagem e secagem terapêutica."] },
     { id: "combo-encanto", cat: "Combos", img: "s_encanto", nome: "Combo Encanto", dur: "1h", preco: 239,
       desc: "Perfeito para quem tem pouco tempo, mas valoriza o autocuidado.",
-      inclui: ["Revitalização facial", "Terapia capilar com secagem terapêutica"] },
-    { id: "spa-duplo", cat: "Experiências", tag: "A dois", img: "s_duplo", nome: "SPA Duplo", dur: "1h40", preco: 639,
-      desc: "O Combo Renovação em dupla: um ritual de amor e presença para transformar o cuidado a dois em memória.",
-      inclui: ["Escalda-pés sensorial", "Revitalização facial", "Terapia capilar", "Massagem relaxante"], obs: "Incluso para cada pessoa" },
-    { id: "combo-alegria", cat: "Experiências", tag: "Kids · 6 a 14 anos", img: "s_kids", nome: "Combo Alegria", dur: "45min", preco: 209,
-      desc: "Um mini SPA para cuidar, acalmar e encantar os pequenos — com produtos suaves, próprios para crianças.",
-      inclui: ["Degustação de bombons", "Escalda-pés", "Hidratação facial", "Hidratação capilar"] },
-    { id: "massagem-relaxante", cat: "Avulsos", img: "s_relaxante", nome: "Massagem Relaxante", preco: 120,
-      desc: "Alivia tensões, melhora a circulação e proporciona relaxamento profundo para corpo e mente.",
-      inclui: ["Costas", "Ombros", "Braços", "Mãos", "Panturrilhas", "Pés"] },
+      inclui: ["Revitalização facial com esfoliação, nutrição, hidratação e massagem.", "Terapia capilar com limpeza, hidratação profunda, massagem e secagem terapêutica."] },
+    { id: "combo-duplo", cat: "SPA Duplo", img: "s_duplo", nome: "Combo Duplo", dur: "1h 40min", preco: 639,
+      desc: "O Combo Renovação em Dupla é a escolha perfeita para uma experiência completa, relaxante e memorável, criada para transformar o cuidado a dois em um ritual de amor e presença.",
+      incluiTitulo: "O que está incluso (para cada pessoa):",
+      inclui: ["Escalda-pés revigorante com escolha sensorial.", "Revitalização facial com esfoliação, nutrição, hidratação e massagem.", "Terapia capilar com limpeza, hidratação profunda, massagem e secagem terapêutica.", "Massagem relaxante nas costas e braços, ombros e panturrilha."] },
+    { id: "combo-alegria", cat: "Kids", tag: "De 6 a 14 anos", img: "s_kids", nome: "Combo Alegria", dur: "45min", preco: 209,
+      desc: "Um momento de cuidado, diversão e bem-estar para os pequenos! Uma experiência relaxante e divertida, feita com carinho e produtos suaves, próprios para crianças.",
+      inclui: ["Degustação de bombons deliciosos.", "Escalda-pés revigorante para relaxar.", "Facial: Hidratação delicada para cuidar da pele com muito amor.", "Capilar: Esfoliação suave no couro cabeludo, hidratação profunda e secagem com técnica relaxante."] },
     { id: "massagem-terapeutica", cat: "Avulsos", img: "s_terapeutica", nome: "Massagem Terapêutica", preco: 149,
-      desc: "Alivia tensões, ativa a circulação, reduz o estresse e promove relaxamento profundo.",
-      inclui: ["Massagem manual", "Ventosaterapia", "Pedras quentes", "Aromaterapia"] },
-    { id: "pedras-quentes", cat: "Avulsos", img: "s_pedras", nome: "Terapia Pedras Quentes", preco: 129,
-      desc: "Pedras aquecidas que aliviam dores musculares, reduzem o estresse e melhoram a circulação.",
-      inclui: ["Massagem manual", "Pedras quentes", "Aromaterapia"] },
-    { id: "spa-pes", cat: "Avulsos", img: "s_spa_pes", nome: "Spa dos Pés", preco: 100,
-      desc: "Escalda-pés aromático, esfoliação suave e hidratação profunda: leveza e bem-estar para os seus pés.",
-      inclui: ["Escalda-pés aromático", "Esfoliação suave", "Hidratação profunda"] },
+      desc: "Em meio à rotina agitada, cuidar de si é essencial. A massagem terapêutica alivia tensões, ativa a circulação, reduz o estresse e promove relaxamento profundo.",
+      chips: ["Massagem manual", "Ventosaterapia", "Pedras quentes", "Aromaterapia"] },
+    { id: "massagem-relaxante", cat: "Avulsos", img: "s_relaxante", nome: "Massagem Relaxante", preco: 120,
+      desc: "Uma experiência completa de bem-estar, que alivia tensões, melhora a circulação e proporciona relaxamento profundo para corpo e mente.",
+      chips: ["Costas", "Ombros", "Braços", "Mãos", "Panturrilhas", "Pés"] },
     { id: "drenagem-spa", cat: "Avulsos", img: "s_drenagem_spa", nome: "Drenagem Linfática", preco: 140,
-      desc: "Técnica suave que estimula o sistema linfático, reduz o inchaço e promove leveza." },
+      desc: "Técnica suave que estimula o sistema linfático, reduz o inchaço, melhora a circulação e promove leveza e bem-estar." },
+    { id: "pedras-quentes", cat: "Avulsos", img: "s_pedras", nome: "Terapia Pedras Quentes", preco: 129,
+      desc: "É uma massagem relaxante feita com pedras aquecidas que ajudam a aliviar dores musculares, reduzir o estresse e melhorar a circulação. Proporciona bem-estar, equilíbrio e uma sensação profunda de relaxamento.",
+      chips: ["Massagem manual", "Pedras quentes", "Aromaterapia"] },
+    { id: "spa-pes", cat: "Avulsos", img: "s_spa_pes", nome: "Spa dos Pés", preco: 100,
+      desc: "Relaxe com um escalda-pés aromático, esfoliação suave e hidratação profunda, proporcionando leveza e bem-estar aos seus pés.",
+      chips: ["Escalda-pés aromático", "Esfoliação suave", "Hidratação profunda"] },
     { id: "terapia-capilar", cat: "Avulsos", img: "s_terapia_capilar", nome: "Terapia Capilar", preco: 169,
-      desc: "Tecnologia e ativos para a saúde do couro cabeludo e fios mais fortes e saudáveis.",
-      inclui: ["Alta frequência", "Limpeza capilar", "Vapor de ozônio", "Massagem ombros e pescoço", "Secagem terapêutica"] },
-    { id: "revitalizacao-facial", cat: "Avulsos", img: "s_revitalizacao", nome: "Revitalização Facial", preco: 109,
-      desc: "Revitaliza, nutre e hidrata a pele, com mais firmeza e efeito lifting imediato. Com geoterapia e massagem.",
-      inclui: ["Esfoliação", "Nutrição", "Hidratação profunda", "Massagem relaxante"] },
+      desc: "Tratamento que une tecnologia e ativos para cuidar da saúde do couro cabeludo e favorecer fios mais fortes e saudáveis.",
+      chips: ["Alta frequência", "Limpeza capilar", "Hidratação profunda com vapor de ozônio", "Massagem relaxante nos ombros e pescoço", "Secagem terapêutica"] },
+    { id: "revitalizacao-facial", cat: "Avulsos", tag: "Geoterapia e massagem", img: "s_revitalizacao", nome: "Revitalização Facial", preco: 109,
+      desc: "Tratamento que revitaliza, nutre e hidrata a pele, proporcionando mais firmeza e um efeito lifting imediato.",
+      chips: ["Esfoliação", "Nutrição", "Hidratação profunda", "Massagem relaxante"] },
   ],
   estetica: [
     { id: "limpeza-convencional", cat: "Limpezas de pele", img: "e_limpeza", nome: "Limpeza de Pele Convencional",
-      desc: "Remove cravos, mílios e células mortas, deixando a pele mais limpa, uniforme e saudável. Pode incluir peeling de diamante e ledterapia.",
-      opcoes: [ { label: "Com a Emili", preco: 160 }, { label: "Com a equipe da Emili", preco: 130 } ],
-      obs: "Quartas: R$ 110 com a equipe (à vista, em dinheiro)" },
+      desc: "Remove cravos, mílios e células mortas, deixando a pele mais limpa, uniforme e saudável. Pode incluir peeling de diamante e ledterapia para melhores resultados.",
+      opcoes: [ { label: "Com a Emili", preco: 160 }, { label: "Com a equipe de Emili", preco: 130 } ],
+      notas: ["Todas as quartas, com a equipe: de R$ 130 por R$ 110 (valor válido apenas para pagamento à vista, em dinheiro em espécie).", "Procedimento da equipe realizado por Carol e Maria Eduarda."] },
     { id: "limpeza-4d", cat: "Limpezas de pele", img: "e_limpeza4d", nome: "Limpeza de Pele 4D",
-      desc: "Sucção profunda, peeling de diamante e tecnologias que uniformizam, controlam a oleosidade e melhoram a firmeza. Finaliza com ledterapia.",
-      opcoes: [ { label: "Com a Emili", preco: 200 }, { label: "Com a equipe da Emili", preco: 170 } ],
-      obs: "Quartas: R$ 140 com a equipe (à vista, em dinheiro)" },
-    { id: "skin-tech", cat: "Limpezas de pele", tag: "Sexta · promo", hot: true, img: "e_skintech", nome: "Limpeza Skin Tech", de: 260, preco: 189,
-      desc: "Protocolo moderno com extração por equipamento, sem extração manual: poros limpos, menos cravos, mais viço e luminosidade.",
-      obs: "Valor promocional às sextas, à vista (dinheiro ou Pix)" },
-    { id: "dermaplaning", cat: "Limpezas de pele", img: "e_dermaplaning", nome: "Adicional Dermaplaning", preco: 50,
-      desc: "Adicione o dermaplaning a qualquer uma das limpezas.", obs: "Às quartas: + R$ 30" },
-    { id: "peeling-mar-morto", cat: "Peelings", tag: "Incluso pós-peeling", img: "e_marmorto", nome: "Peeling do Mar Morto",
-      desc: "100% natural, com descamação de 3 a 5 dias. Indicado para manchas de acne: pele mais clara, uniforme e viçosa.",
+      desc: "Sucção profunda que remove impurezas e cravos, combinada com peeling de diamante e tecnologias que uniformizam, controlam a oleosidade e melhoram a firmeza. Finalização com ativos específicos e ledterapia regeneradora.",
+      opcoes: [ { label: "Com a Emili", preco: 200 }, { label: "Com a equipe de Emili", preco: 170 } ],
+      notas: ["Todas as quartas, com a equipe: de R$ 170 por R$ 140 (valor válido apenas para pagamento à vista, em dinheiro em espécie).", "Procedimento da equipe realizado por Carol e Maria Eduarda."] },
+    { id: "dermaplaning", cat: "Limpezas de pele", img: "e_dermaplaning", nome: "Dermaplaning (adicional)", preco: 50,
+      desc: "Adicione o dermaplaning a qualquer uma das limpezas por apenas mais R$ 50,00.",
+      notas: ["Todas as quartas: adicione por apenas mais R$ 30,00."] },
+    { id: "skin-tech", cat: "Limpeza Skin Tech", img: "e_skintech", nome: "Limpeza Skin Tech",
+      desc: "A Limpeza Skin Tech é um protocolo de limpeza de pele mais moderno e completo, que combina técnicas de higienização profunda com tecnologia para remover impurezas, controlar a oleosidade e melhorar a qualidade da pele. A extração é realizada por meio de equipamento, sem extração manual!",
+      chips: ["Limpeza profunda dos poros", "Redução de cravos e impurezas", "Pele mais fresca e equilibrada", "Mais viço, maciez e luminosidade"],
+      opcoes: [ { label: "Valor", preco: 260 }, { label: "Sexta-feira", sub: "Pagamento à vista, em dinheiro em espécie e pix", preco: 189 } ] },
+    { id: "peeling-mar-morto", cat: "Peelings", tag: "Incluso pós peeling", img: "e_marmorto", nome: "Peeling do Mar Morto",
+      desc: "100% natural, promove descamação entre 3 a 5 dias, renovando a pele de forma intensa. Indicado para manchas de acne, deixa a pele mais clara, uniforme, viçosa e com aspecto jovem e saudável.",
       opcoes: [ { label: "Facial", preco: 390 }, { label: "Costas", preco: 650 } ] },
     { id: "peeling-evolution", cat: "Peelings", img: "e_evolution", nome: "Peeling Evolution", preco: 800, unidade: "3 sessões",
-      desc: "Clareia melasmas e manchas de acne, rejuvenesce e uniformiza o tom. Aplicação por 3 dias com cuidados em casa." },
-    { id: "peeling-diamante", cat: "Peelings", img: "e_diamante", nome: "Peeling de Diamante", preco: 130, unidade: "por sessão",
-      desc: "Esfoliação com ponteira diamantada a vácuo. Melhora a textura, estimula colágeno e suaviza poros. Indolor, sem descamação." },
+      desc: "Clareia melasmas e manchas de acne, promove rejuvenescimento e uniformiza o tom da pele. Aplicação por 3 dias e cuidados em casa para potencializar os resultados. Evite sol e não é indicado antes de viagens à praia." },
+    { id: "peeling-diamante", cat: "Peelings", img: "e_diamante", nome: "Peeling Diamante", preco: 130, unidade: "por sessão",
+      desc: "Renova a pele através de uma esfoliação com ponteira diamantada a vácuo. Melhora a textura, estimula o colágeno, controla a oleosidade e suaviza poros e imperfeições. Indolor, sem descamação ou vermelhidão. Resultados em média de 4 a 6 sessões." },
     { id: "peeling-quimico", cat: "Peelings", img: "e_quimico", nome: "Peeling Químico", preco: 130, unidade: "por sessão",
-      desc: "Ácidos que renovam as camadas da pele, tratando manchas, acne e sinais de envelhecimento." },
-    { id: "acne", cat: "Faciais", img: "e_acne", nome: "Acne e Cicatrizes", preco: 1200, apartir: true,
-      desc: "Programa personalizado para tratar espinhas e marcas, com resultados visíveis na textura da pele." },
-    { id: "melasma", cat: "Faciais", img: "e_melasma", nome: "Tratamento para Melasma", preco: 800, apartir: true,
-      desc: "Uniformização da pele e clareamento de manchas escuras com tecnologias e ativos específicos." },
-    { id: "verrugas", cat: "Faciais", img: "e_verrugas", nome: "Cauterização de Verrugas", preco: 180, apartir: true,
+      desc: "Utiliza ácidos para renovar as camadas da pele, ajudando a tratar manchas, acne e sinais de envelhecimento." },
+    { id: "acne", cat: "Tratamentos faciais", img: "e_acne", nome: "Acne e Cicatrizes", preco: 1200, apartir: true,
+      desc: "Programa personalizado para tratar espinhas e marcas deixadas por elas, com resultados visíveis na textura e aparência da pele." },
+    { id: "melasma", cat: "Tratamentos faciais", img: "e_melasma", nome: "Tratamento para Melasma", preco: 800, apartir: true,
+      desc: "Foco na uniformização da pele e clareamento de manchas escuras, utilizando tecnologias e ativos específicos." },
+    { id: "verrugas", cat: "Tratamentos faciais", img: "e_verrugas", nome: "Cauterização de Verrugas", preco: 180, apartir: true,
       desc: "Procedimento rápido e eficaz para remover pequenas verrugas da face e pescoço com jato de plasma." },
-    { id: "metodo-koreano", cat: "Faciais", tag: "Exclusivo", hot: true, img: "e_koreano", nome: "Método Koreano", preco: 1987,
-      desc: "Protocolo exclusivo que associa tecnologias de estímulo de colágeno ao peeling coreano: pele lisa, poros menos aparentes, firmeza e efeito lifting.",
-      inclui: ["4 sessões de tecnologias", "4 sessões de peeling coreano"] },
-    { id: "hifu", cat: "HIFU", tag: "Efeito lifting", img: "e_hifu", nome: "HIFU — Ultrassom Microfocado",
-      desc: "Efeito lifting imediato e progressivo, estimulando colágeno e elastina. Melhora flacidez e define o contorno facial, sem alterar suas expressões.",
-      opcoes: [ { label: "Rosto + pescoço + papada", preco: 1500 }, { label: "Rosto", preco: 1000 }, { label: "Papada", preco: 598 }, { label: "Pescoço", preco: 598 } ],
-      obs: "1 sessão · retorno em 3 meses" },
-    { id: "maci", cat: "MACI", tag: "Protocolo exclusivo", hot: true, img: "e_maci", nome: "MACI — Clareamento Íntimo",
-      desc: "Método avançado criado por Emili Guedes para uniformizar o tom, clarear e melhorar o aspecto das regiões íntimas. Inclui produto home care.",
-      opcoes: [ { label: "Axila", dur: "8 sessões", preco: 980 }, { label: "Virilha completa", dur: "8 sessões", preco: 1400 }, { label: "Interno de coxas", dur: "8 sessões", preco: 1400 }, { label: "Bumbum", dur: "4 sessões", preco: 850 } ] },
-    { id: "drenagem", cat: "Corporais", img: "e_drenagem", nome: "Drenagem Linfática", tag: "Método Renata França", preco: 150, unidade: "por sessão",
-      desc: "Desinchaço, melhora da circulação e contorno corporal, com resultados já nas primeiras sessões." },
-    { id: "vasinhos", cat: "Corporais", img: "e_vasinhos", nome: "Aplicação de Vasinhos", preco: 150, unidade: "por sessão",
-      desc: "Elimina microvasos visíveis (telangiectasias), especialmente nas pernas, deixando a pele mais uniforme." },
-    { id: "foliculite", cat: "Corporais", img: "e_foliculite", nome: "Foliculite Corporal", preco: 850,
-      desc: "Trata a inflamação dos folículos (bolinhas e vermelhidão em glúteos, pernas e costas), acalma e reduz marcas." },
+    { id: "drenagem", cat: "Tratamentos corporais", tag: "Método Renata França", img: "e_drenagem", nome: "Drenagem Linfática", preco: 150, unidade: "por sessão",
+      desc: "Técnica reconhecida por promover desinchaço, melhora da circulação e contorno corporal, com resultados visíveis logo nas primeiras sessões." },
+    { id: "vasinhos", cat: "Tratamentos corporais", img: "e_vasinhos", nome: "Aplicação de Vasinhos", preco: 150, unidade: "por sessão",
+      desc: "Com a aplicação específica, eliminamos microvasos visíveis (telangiectasias), especialmente nas pernas, devolvendo à sua pele um aspecto mais uniforme e bonito." },
+    { id: "foliculite", cat: "Tratamentos corporais", img: "e_foliculite", nome: "Foliculite Corporal", preco: 850,
+      desc: "Inflamação nos folículos pilosos que causa bolinhas, vermelhidão e desconforto, principalmente em regiões como glúteos, pernas e costas. O tratamento ajuda a limpar, acalmar a pele e reduzir marcas, deixando-a mais lisa e saudável." },
+    { id: "maci", cat: "MACI", tag: "Método avançado de clareamento íntimo", img: "e_maci", nome: "MACI",
+      desc: "Um protocolo exclusivo, criado por Emili Guedes, para uniformizar o tom, clarear e melhorar o aspecto das regiões íntimas, trazendo mais segurança, liberdade e autoestima para você.",
+      escolha: "Regiões para realizar o MACI:",
+      opcoes: [ { label: "Axila + produto home care", dur: "8 sessões", preco: 980 }, { label: "Virilha completa + produto home care", dur: "8 sessões", preco: 1400 }, { label: "Interno de coxas + produto home care", dur: "8 sessões", preco: 1400 }, { label: "Bumbum + produto home care", dur: "4 sessões", preco: 850 } ] },
+    { id: "hifu", cat: "HIFU", tag: "Retorno em 3 meses", img: "e_hifu", nome: "HIFU — Ultrassom Microfocado",
+      desc: "O HIFU – ultrassom microfocado – promove efeito lifting imediato e progressivo, estimulando colágeno e elastina. Melhora a flacidez do rosto, papada e pescoço, define o contorno facial e devolve firmeza à pele, tudo de forma natural, sem alterar suas expressões.",
+      escolha: "Regiões para realizar o HIFU:",
+      opcoes: [ { label: "Rosto + pescoço + papada", dur: "1 sessão", preco: 1500 }, { label: "Rosto", dur: "1 sessão", preco: 1000 }, { label: "Papada", dur: "1 sessão", preco: 598 }, { label: "Pescoço", dur: "1 sessão", preco: 598 } ] },
+    { id: "metodo-koreano", cat: "Método Koreano", tag: "Protocolo exclusivo da clínica", img: "e_koreano", nome: "Método Koreano", preco: 1987, unidade: "4 sessões de tecnologias + 4 sessões de peeling coreano",
+      desc: "Um protocolo exclusivo da clínica, desenvolvido para tratar a pele de forma profunda e completa. A técnica associa tecnologias de estímulo de colágeno ao peeling coreano, proporcionando renovação, luminosidade, melhora da textura e um aspecto mais saudável e rejuvenescido.",
+      chips: ["Pele mais lisa e uniforme", "Poros menos aparentes", "Mais firmeza e luminosidade", "Aspecto rejuvenescido", "Efeito lifting"] },
   ],
 };
 
@@ -263,9 +270,11 @@ function cardHTML(item, i) {
       <span class="card__cat">${esc(item.cat)}</span>
       <h3>${esc(item.nome)}</h3>
       <p class="card__desc">${esc(item.desc)}</p>
-      ${item.inclui ? `<ul class="card__inc">${item.inclui.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${item.inclui ? `${item.incluiTitulo ? `<p class="card__label">${esc(item.incluiTitulo)}</p>` : ""}<ul class="card__list">${item.inclui.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${item.chips ? `<ul class="card__inc">${item.chips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${item.escolha ? `<p class="card__label">${esc(item.escolha)}</p>` : ""}
       ${optsBlock}
-      ${item.obs ? `<p class="card__desc"><small>✦ ${esc(item.obs)}</small></p>` : ""}
+      ${item.notas ? item.notas.map((n) => `<p class="card__note">${esc(n)}</p>`).join("") : ""}
       <div class="card__foot">
         ${priceBlock}
         <div class="card__btns">
@@ -304,15 +313,15 @@ function entryFor(item) {
   if (item.opcoes) {
     const idx = +(document.querySelector(`input[name="opt-${item.id}"]:checked`)?.value || 0);
     const o = item.opcoes[idx];
-    return { key: `${item.id}:${idx}`, nome: item.nome, detalhe: [o.label, o.sub, o.dur].filter(Boolean).join(" · "), preco: o.preco, img: item.img, obs: item.obs };
+    return { key: `${item.id}:${idx}`, nome: item.nome, detalhe: [o.label, o.sub, o.dur].filter(Boolean).join(" · "), preco: o.preco, img: item.img, obs: (item.notas || []).join(" ") };
   }
-  return { key: item.id, nome: item.nome, detalhe: item.unidade || (item.dur ? `Duração ${item.dur}` : item.cat), preco: item.preco, img: item.img, apartir: !!item.apartir, obs: item.obs };
+  return { key: item.id, nome: item.nome, detalhe: item.unidade || (item.dur ? `Duração ${item.dur}` : item.cat), preco: item.preco, img: item.img, apartir: !!item.apartir, obs: (item.notas || []).join(" ") };
 }
 
 const AREA = { spa: "Spa (Sala 212)", estetica: "Estética (Sala 1402)" };
 function bookNow(e, area) {
   const nome = $("#cartName")?.value.trim();
-  const msg = `Olá! ${nome ? `Meu nome é ${nome}. ` : ""}Vim pelo site e escolhi este serviço:\n\n*${e.nome}*${e.detalhe ? `\n${e.detalhe}` : ""}\nValor: ${e.apartir ? "a partir de " : ""}${brl(e.preco)}${e.obs ? ` (${e.obs})` : ""}\nÁrea: ${area}\n\nGostaria de agendar. Quais horários vocês têm disponíveis?`;
+  const msg = `Olá! ${nome ? `Meu nome é ${nome}. ` : ""}Vim pelo site e escolhi este serviço:\n\n*${e.nome}*${e.detalhe ? `\n${e.detalhe}` : ""}\nValor: ${e.apartir ? "a partir de " : ""}${brl(e.preco)}\nÁrea: ${area}${e.obs ? `\n\nObs.: ${e.obs}` : ""}\n\nGostaria de agendar. Quais horários vocês têm disponíveis?`;
   window.open(waLink(msg), "_blank", "noopener");
 }
 
