@@ -166,10 +166,12 @@ $$("a", nav).forEach((a) => a.addEventListener("click", () => {
 }));
 
 /* ---------- Reveal on scroll ---------- */
+const isStatic = matchMedia("(max-width: 920px)").matches;
+if (isStatic) $$(".reveal").forEach((el) => el.classList.add("is-in"));
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
 }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-$$(".reveal").forEach((el) => io.observe(el));
+if (!isStatic) $$(".reveal").forEach((el) => io.observe(el));
 
 /* ---------- Cart (Minha seleção) ---------- */
 const CART_KEY = "eg_selecao_v1";

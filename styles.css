@@ -25,10 +25,10 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; overflow-x: hidden; overflow-x: clip; }
 body {
   margin: 0; font-family: var(--sans); color: var(--ink); background: var(--cream);
-  font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; overflow-x: hidden; overflow-x: clip; overscroll-behavior-x: none;
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
@@ -419,3 +419,31 @@ input.is-invalid { border-color: #b4472f; }
 .card__note { margin: 0; font-size: .78rem; color: var(--muted); line-height: 1.45; padding-left: 10px; border-left: 2px solid var(--sand-2); }
 .laser__hint { margin-top: 8px !important; font-weight: 600; color: var(--green-800) !important; }
 .rate span { display: block; margin-top: 6px; }
+
+/* =========================================================
+   Celular e tablet: site estático, sem balanço lateral
+   ========================================================= */
+@media (max-width: 920px) {
+  /* nada passa da largura da tela */
+  main, section, footer { max-width: 100%; overflow-x: clip; }
+  .about__sign { right: 8px; bottom: -18px; width: 104px; height: 104px; padding: 20px 14px; }
+  .hero__float--a { left: -6%; }
+  .hero__badge { right: 0; }
+
+  /* conteúdo aparece pronto, sem animação de entrada */
+  .reveal, .reveal.is-in { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .card, .laser { animation: none !important; }
+  .gallery img:nth-child(even), .gallery img.reveal.is-in:nth-child(even) { transform: none !important; }
+
+  /* nada se mexendo sozinho */
+  .hero__arch img { animation: none; transform: none; }
+  .hero__float--a { animation: none; }
+  .wa-float::before { animation: none; display: none; }
+  .card:hover, .world:hover img, .card:hover .card__media img, .btn:hover { transform: none; }
+
+  /* faixa de serviços: texto parado, quebrando linha, em vez de deslizar */
+  .marquee { padding: 16px 0; }
+  .marquee__track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; gap: 6px 14px; padding: 0 16px; white-space: normal; font-size: 1.15rem; }
+  .marquee__track > :nth-child(n+19) { display: none; }
+  .marquee__track > i:nth-child(18) { display: none; }
+}
